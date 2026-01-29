@@ -24,7 +24,7 @@ function cn(...inputs: ClassValue[]) {
   return twMerge(clsx(inputs));
 }
 
-const API_BASE_URL = 'http://localhost:3000';
+const API_BASE_URL = 'https://server-api-flocify-7wrx.onrender.com';
 
 export default function Dashboard() {
   const [sensorData, setSensorData] = useState<{ temperature?: number; ph?: number; tds?: number; turbidity?: number; distance?: number } | null>(null);
